@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 4 | Tier 1 | 19h | 4 |
+| Week 4 | Tier 2 | 19h | 4 |
 
 ## Contents
 
@@ -96,7 +96,7 @@ W4:
       (footprints / schematics: https://wiki.seeedstudio.com/XIAO-RP2040/#resources)
 
   LCSC:
-    Displays:
+    Displays: 
       4 * https://www.lcsc.com/product-detail/C7471924.html ($8.88)
 
     Buttons (for image selection):
@@ -104,7 +104,7 @@ W4:
 
     Potentiometer (for brightness control):
       https://www.lcsc.com/product-detail/C470643.html
-
+  
     Male Headers (for connecting everything together):
       https://www.lcsc.com/product-detail/C2337.html
 
