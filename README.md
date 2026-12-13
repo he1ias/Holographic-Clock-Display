@@ -51,7 +51,7 @@ That's it! Simply connect to the ESP32 via USB-C and the clock will turn itself 
 
 | Item | Qty | Supplier | Cost/item | Total Cost | Link |
 |------|----:|----------|----------:|-----------:|------|
-| XIAO RP2040 ESP32 | 1 | seeedstudio | $3.90 | $3.90 | [Link](https://www.seeedstudio.com/XIAO-RP2040-v1-0-p-5026.html) |
+| XIAO ESP32C3 | 1 | seeedstudio | $4.90 | $4.90 | [Link](	https://www.seeedstudio.com/Seeed-XIAO-ESP32C3-p-5431.html) |
 | Display | 4 | LCSC | $2.22 | $8.88 | [Link](https://www.lcsc.com/product-detail/C7471924.html) |
 | Button | 10 | LCSC | $0.06 | $0.60 | [Link](https://www.lcsc.com/product-detail/C49393619.html) |
 | Thumbwheel Potentiometer | 1 | LCSC | $1.08 | $1.08 | [Link](https://www.lcsc.com/product-detail/C470643.html) |
@@ -59,6 +59,4 @@ That's it! Simply connect to the ESP32 via USB-C and the clock will turn itself 
 | JLCPCB | 1 | JLC | $4.00 | $4.00 | [Link](https://jlcpcb.com/) |
 | JLC3DP | 1 | JLC | $6.50 | $6.50 | [Link](https://www.jlc3dp.com) |
 | Reflective material (eg. acrylic sheet) (Already owned) | 1 | Amazon | $0.01 | $0.01 | [Link](https://www.amazon.com.au/Pack-Clear-Acrylic-Sheets-Transparent/dp/B0H6PXC3K6) |
-| M2 Screws (Already owned) | 4 | AliExpress | $0.01 | $0.04 | [Link](https://www.aliexpress.com/item/4000056753202.html) |
-| Estimated total shipping | 1 | | | $13.00 | |
-| **Total** | | | | **$38.81** | |
+| M2 Screws (Already owned) | 4 | AliExpress | $0.01 | $0.04 | [Link](https://www.aliexpress.com/item/4000056753202) |
